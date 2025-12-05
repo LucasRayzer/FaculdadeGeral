@@ -1,0 +1,87 @@
+body {
+    font-family: monospace, sans-serif; 
+    background-color: #b8aeae96; 
+    margin: 0;
+    padding: 0;
+}
+nav ul  {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    background-color: #050202;
+    display: flex;
+    justify-content: space-around;
+    color: #fff;
+}
+nav ul li {
+    padding: 15px;
+    text-align: center;
+}
+header {
+    text-align: center;
+    padding: 20px;
+    width: 100%;
+}
+.hobbies, .socialMedia, form {
+    background-color: #fff;
+    margin: 2%;
+    padding: 20px;
+    border-radius: 5px;
+    width: 100%;
+}
+.personalDetails{
+    background-color: #fff;
+    margin: 2%;
+    padding: 20px;
+    border-radius: 5px;
+    width: 80%;
+}
+.divBlock{
+    display :flex;
+    align-items: flex-start;
+    border-radius: 5px;
+    margin: 2%;
+    background-color: #00000028;
+    align-items: center;
+}
+button{
+background-color: #000000;
+color: white;
+}
+
+a{
+    text-decoration: none;
+    color: rgb(255, 255, 255);
+}
+
+
+.imagemContainer{
+        border: 2px solid rgba(0, 0, 0, 0.664);
+        border-radius: 15%; 
+        width:250px; 
+        height: 250px; 
+        overflow: hidden;
+        margin-right: 30px;
+}
+.imagem{
+    width: 100%;
+    height: auto;
+}
+
+
+.socialMedia a {
+    color: #044e75; 
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}
+
+.socialMedia a .fab {
+    margin-right: 10px; 
+}
+.emailContainer{
+    color: #044e75;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+}

@@ -1,0 +1,26 @@
+#flex-container{
+    display: flex;
+    border-radius: 2px solid rgb(255, 0, 0);
+    padding: 10px;
+    height: 100px;
+    background-color: black;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+#nav{
+    background-color: ghostwhite;
+}
+
+.flex-item{
+    background-color: aliceblue;
+    height: 80px;
+    width: 150px;
+    margin: 50px;
+    border-radius: 5px;
+    text-align: center;
+    text-justify: center;
+   
+}

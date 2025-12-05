@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE-edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./estilo.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+    <script src="index.js"></script>
+    <title>Meu perfil</title>
+</head>
+
+<body>
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#informacoes-pessoais">Informações Pessoais</a></li>
+            <li><a href="#hobbies">Hobbies</a></li>
+            <li><a href="#contato">Contato</a></li>
+        </ul>
+    </nav>
+
+    <div class = "divBlock">
+        <header>
+            <p>Olá, meu nome é Lucas Pietro Biasi Rayzer</p>
+            <p>Vim do oeste catarinense, tenho 20 anos e estudo Engenharia de Software na UDESC-CEAVI</p>
+        </header>
+    </div>
+
+    <div class = "divBlock">
+       
+    <div class="personalDetails" id="informacoes-pessoais">
+        <h1>Informações Pessoais</h1>
+        <h2>Data de nascimento : 23/02/2004</h2>
+        <h2>Campo Erê</h2>
+        <h2>Engenheiro de software</h2>   
+    </div>
+
+    <div class = "imagemContainer">
+        <img class="imagem" src="./WEB.png" alt="Foto de perfil"></div>
+    
+    </div>
+   
+    <div class = "divBlock">
+        <div class="hobbies" id="hobbies">
+            <h2>Meus Hobbies</h2>
+            <ul>
+                <li>Academia</li>
+                <li>Ouvir música</li>
+                <li>Jogar jogos virtuais</li>
+                <li>Viagens</li>
+            </ul>
+        </div>
+    </div>
+
+    <div class = "divBlock">
+        <div class="socialMedia" id="contato">
+         <a href="https://github.com/LucasRayzer" target="_blank">
+               <i class="fab fa-github"></i> Confere meu GitHub
+            </a>
+        </div>
+    </div>
+
+    <div class = "divBlock">  
+        <form id="emailForm" >
+            <h1>Adicione um e-mail para contato!</h1>
+            <label for="email">Email(obrigatório):</label>
+            <input type="email" id="email" name="email" required>
+            <br>
+        
+            <label for="mensagem">Mensagem(obrigatório):</label>
+            <textarea id="mensagem" name="mensagem" required></textarea>
+            <br>
+        
+            <button id="enviar" type="button">Enviar</button>
+            <button type="button" id="emails">Emails</button>
+        </form>
+    </div>
+    <div class = "divBlock">
+        <form id="emailform">
+            <div id="emailContainer">
+            <h1>Lista de E-mails</h1>
+                <table>
+                    <h2>Email</h2>
+                <tbody id="emailList">
+                    <!-- A tabela será inserida aqui dinamicamente -->
+                </tbody>
+                </table>
+                <table>
+                    <h2>Mensagem</h2>
+                    <tbody id="mensagemList">
+
+                    </tbody>
+                </table>
+            </div>
+        </form>
+    </div>
+</body>
+</html>

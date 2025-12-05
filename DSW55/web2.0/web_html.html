@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="web_css.css">
+    <script src="web_js.js"></script>
+    <title>Document</title>
+</head>
+
+<body>
+   <!-- Navbar -->
+   <div class="navbar">
+    <a href="#profile">Foto de Perfil</a>
+    <a href="#personal-info">Informações Pessoais</a>
+    <a href="#github">GitHub</a>
+    <a href="#contact">Contato</a>
+    <a href="#submit" id="submit-link">Enviar</a>
+  </div>
+
+  <!-- Divs -->
+  <div class="container">
+    <div class="infoContainer">
+      <h2>Informações Pessoais</h2>
+      <!-- Aqui você pode adicionar as informações pessoais -->
+      <div class="info">
+        <p><strong>Nome:</strong> Seu Nome</p>
+        <p><strong>Idade:</strong> Sua Idade</p>
+        <p><strong>Cidade:</strong> Sua Cidade</p>
+        <p><strong>Interesses:</strong> Seus Interesses</p>
+      </div>
+    </div>
+    
+    <div class="imagemContainer">
+      <h2>Foto de Perfil</h2>
+      <!-- Aqui você pode adicionar a foto de perfil -->
+      
+        <img class = "imagem" src="WEB.png" alt="Foto de Perfil">
+      
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="contact">
+      <h2>Contato</h2>
+      <form id="contact-form">
+        <label for="name">Nome:</label>
+        <input type="text" id="name" name="name" required><br><br>
+        
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required><br><br>
+        
+        <label for="message">Mensagem:</label><br>
+        <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+        
+        <input type="submit" value="Enviar">
+      </form>
+    </div>
+
+   
+     <!-- Lista de Contato -->
+     <div id="contact-list">
+      <h2>Lista de Contato</h2>
+      <ul id="contact-info"></ul>
+      <button id="show-button" type="button">Exibir</button>
+    </div>
+  </div>
+
+</body>
+</html>

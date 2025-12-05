@@ -1,0 +1,20 @@
+header {
+    height: 500px;
+    background-color: lightskyblue;
+    position: relative;
+}
+div {
+    background-color: brown;
+    position: relative;
+    height: 200px;
+    margin: 4%;
+}
+nav {
+    height: 100px;
+    background-color: blue;
+    position: relative;
+}
+footer {
+    background-color: black;
+    height: 100px;
+}

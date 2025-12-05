@@ -1,0 +1,17 @@
+header, section, footer, aside, nav, article {
+    display: block;
+}
+p {
+    width: auto ; 
+    margin: 5px;
+    background-color: yellow;
+}
+#p2 {
+    background-color: brown;
+}
+.classe_p{
+    background-color: blueviolet;
+}
+li.burh div {
+    background-color: chartreuse;       
+}       

@@ -1,0 +1,21 @@
+p {
+    border: 5px solid blueviolet;
+    background-color: pink;
+    width:fit-content;
+    display: flexbox;
+    justify-content: center;
+    margin: auto;
+}
+strong {
+
+    display: flex;
+    justify-content: center;
+}
+h1 {
+    display: flex;
+    justify-content: center;
+}
+a {
+    display: flex;
+    justify-content: center;
+}

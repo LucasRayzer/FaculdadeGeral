@@ -1,0 +1,24 @@
+h1 {
+    font-family: Helvetica;
+    color: rgba(255, 255, 255, 1.0);
+    border: 5px solid red;
+    width: fit-content;
+}
+body {
+    background-color: #000000;
+}
+p {
+    color: chartreuse;
+}
+a {
+    color: blueviolet;
+}
+a:hover {
+    color: aqua;
+}
+a:link {
+    color: crimson;
+}
+strong {
+    color: white;
+}

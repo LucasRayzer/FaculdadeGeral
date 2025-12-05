@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="ProjectModuleManager">
+    <modules>
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/Composite/Composite.iml" filepath="$PROJECT_DIR$/ProjectPattern/Composite/Composite.iml" />
+      <module fileurl="file://$PROJECT_DIR$/../../PPR55/ProjectPattern/Decorator/Decorator.iml" filepath="$PROJECT_DIR$/../../PPR55/ProjectPattern/Decorator/Decorator.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/Factory-Template/Factory-Template.iml" filepath="$PROJECT_DIR$/ProjectPattern/Factory-Template/Factory-Template.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/MVC/HermosoStovisk/HermosoStovisk.iml" filepath="$PROJECT_DIR$/ProjectPattern/MVC/HermosoStovisk/HermosoStovisk.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/MVC/MVC.iml" filepath="$PROJECT_DIR$/ProjectPattern/MVC/MVC.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/Observer/Observer.iml" filepath="$PROJECT_DIR$/ProjectPattern/Observer/Observer.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/PPR55.iml" filepath="$PROJECT_DIR$/.idea/PPR55.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/State/State.iml" filepath="$PROJECT_DIR$/ProjectPattern/State/State.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/VisitorEstudos/VisitorEstudos.iml" filepath="$PROJECT_DIR$/ProjectPattern/VisitorEstudos/VisitorEstudos.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/abstractfactory/abstractfactory.iml" filepath="$PROJECT_DIR$/ProjectPattern/abstractfactory/abstractfactory.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/MVC/mvc03/src/mvc03.iml" filepath="$PROJECT_DIR$/ProjectPattern/MVC/mvc03/src/mvc03.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/MVC/mvc04/mvc04.iml" filepath="$PROJECT_DIR$/ProjectPattern/MVC/mvc04/mvc04.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/MVC/mvc04- Professor/mvc04- Professor.iml" filepath="$PROJECT_DIR$/ProjectPattern/MVC/mvc04- Professor/mvc04- Professor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/visitor/visitor.iml" filepath="$PROJECT_DIR$/ProjectPattern/visitor/visitor.iml" />
+      <module fileurl="file://$PROJECT_DIR$/ProjectPattern/visitor/visitor1.iml" filepath="$PROJECT_DIR$/ProjectPattern/visitor/visitor1.iml" />
+    </modules>
+  </component>
+</project>

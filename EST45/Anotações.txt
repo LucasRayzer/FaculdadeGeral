@@ -1,0 +1,106 @@
+N° de vértices define a ordem do grafo
+N° de arestas define o tamanho do grafo
+
+
+Densidade do grafo
+
+Grafo: 2m/n²-n
+Dígrafo:  m/n²
+
+matriz de adjacencia
+espaço O(n²)
+acesso a uma aresta(u,v)[ver se ela existe] O(1)
+acesso aos vizinhos de um vértice O(n)
+acesso a todas as arestas O(n²)
+
+Lista de adjacencia
+
+espaço O(m+n)
+acesso a uma aresta(u,v)[ver se ela existe] O(grau (u))
+acesso aos vizinhos de um vértice O(Grau(v))
+acesso a todas as arestas O(m + n)
+
+
+arrays são bons quando necessito de uma busca binária e acesso aleatório
+
+listas são boas para operações de remoção e inserção
+
+
+PseudoMeuzo Busca
+
+A<- {s}
+While A != 0
+  u<- Extrai nodo/vértice de A
+  visita u
+  adiciona todo vértice vizinho de u ainda não visitado à N(u)
+  A<- A U N (u)
+
+
+PseudoMeuzo Djikstra O(m log n) usando heap
+t<- vértice desejado
+Q<- V
+set d(v) = infinto and p(v)=-1 for each u E V O(n)
+set d(s) = 0
+while Q != 0 O(n)
+ u <- extractMin (Q) se usar heap (log n)
+	for each vertice adjacent a u  O(m)
+	if d(v) > d(u) + w(u,v) do
+	d(v) = d(u) + w(u,v)
+	p(v) = u
+//para achar caminho de t a s:
+ 	if u == t
+  	break;
+
+PseudoMeuzo Componente Conexo
+
+C<- V
+
+While a aresta (u,v) existe onde u E C e v NE C
+C <- v 
+
+
+pseudoMeuzo Prim
+
+Q<--V
+set d(v) == infinito and p(v) ==-1 for each v E Q
+set d(s)==0;
+while (Q!=0)
+	u<-- extractMin(Q);
+	for each adjacent de d(v) não visitado onde u E Q faça
+	if(d(v)> w(u,v)and v E Q)
+	d(v)==w(u,v)
+	p(v) ==u
+
+
+
+Grafo: 2m/n²-n=0.5 n=5
+
+Dígrafo:  m/n²=0.3 n=6
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
